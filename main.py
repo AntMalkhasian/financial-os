@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Financial OS — project status report."""
+"""Finova — project status report."""
 
 
 def summarize_features(features):
@@ -23,7 +23,7 @@ def summarize_features(features):
 
 
 def main():
-    project = "Financial OS"
+    project = "Finova"
 
     features = [
         {

@@ -50,7 +50,7 @@ Future technologies:
 ## Project Structure
 
 ```text
-financial-os/
+finova/
 │
 ├── README.md
 ├── .gitignore
