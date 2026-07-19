@@ -4,7 +4,7 @@ Financial OS is a personal finance management platform designed for people livin
 
 The goal of this project is to help users manage their finances in one place, including income, expenses, budgets, subscriptions, savings, and investments.
 
----
+---------
 
 ## Features
 
@@ -25,7 +25,7 @@ The goal of this project is to help users manage their finances in one place, in
 - Student Financial Planner
 - Investment Tracker (Crypto, Gold, Stocks)
 
----
+---------
 
 ## Technologies
 
