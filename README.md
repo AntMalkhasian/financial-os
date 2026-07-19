@@ -1,6 +1,6 @@
-# Financial OS
+# Finova
 
-Financial OS is a personal finance management platform designed for people living in Armenia.
+Finova is a personal finance management platform designed for people living in Armenia.
 
 The goal of this project is to help users manage their finances in one place, including income, expenses, budgets, subscriptions, savings, and investments.
 
